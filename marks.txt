@@ -1,0 +1,4 @@
+Mathematics: 78
+Physics: 85
+Computer Science: 91
+English: 82
